@@ -1,0 +1,12 @@
+# Release notes
+
+## v261129.0
+
+First public release of Bagy, a macOS menu bar app for tracking Google Antigravity quota.
+
+- See five-hour and weekly quota in the menu bar, and open the dashboard for a breakdown by model group and local reset times.
+- Switch between Remaining and Used. The dashboard pairs color-coded gauges with rolling percentages and synchronized needles, and respects macOS Reduce Motion.
+- Pin a model group, choose automatic or manual refresh, and show the current quota mode in the menu bar tooltip.
+- Get guided recovery steps when the Antigravity CLI is unavailable or needs you to sign in.
+
+Requires macOS 14 or later on Apple silicon or Intel, and the signed-in Google Antigravity CLI (`agy`).
