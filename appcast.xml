@@ -1,0 +1,31 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Bagy</title>
+        <item>
+            <title>261129.0</title>
+            <pubDate>Sun, 29 Nov 2026 01:49:43 +0800</pubDate>
+            <link>https://github.com/cxa/bagy</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/bagy/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2611.29.0</sparkle:version>
+            <sparkle:shortVersionString>261129.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[First public release of Bagy, a macOS menu bar app for tracking Google Antigravity quota.
+
+- See five-hour and weekly quota in the menu bar, and open the dashboard for a breakdown by model group and local reset times.
+- Switch between Remaining and Used. The dashboard pairs color-coded gauges with rolling percentages and synchronized needles, and respects macOS Reduce Motion.
+- Pin a model group, choose automatic or manual refresh, and show the current quota mode in the menu bar tooltip.
+- Get guided recovery steps when the Antigravity CLI is unavailable or needs you to sign in.
+- Bagy now follows the macOS language preference and supports the same 12 languages as the Bagy website.
+- Bagy checks for updates with Sparkle. To check manually, choose Check for Updates… above Quit Bagy.
+
+Requires macOS 14 or later on Apple silicon or Intel, and the signed-in Google Antigravity CLI (`agy`).
+]]></description>
+            <enclosure url="https://github.com/cxa/bagy/releases/download/v261129.0/Bagy-261129.0.dmg" length="4284674" type="application/octet-stream" sparkle:edSignature="CvPAnZUrrd8vqY7H6HNpe3YZLJzaE22G2KMNZZ9ptsc/ortoM7elkUMIjSH1seL/UdsIM16IwBZ7MpLcX55NCw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: khjDF3lccQ+tO1AGSDfOEgQt+pBSbT8Pc1bYP1EMFyKgUBiShcF1N9Z4wAcrm10Uvibkw6KH2q4vuf/yAZ/CDg==
+length: 2203
+-->

@@ -8,5 +8,7 @@ First public release of Bagy, a macOS menu bar app for tracking Google Antigravi
 - Switch between Remaining and Used. The dashboard pairs color-coded gauges with rolling percentages and synchronized needles, and respects macOS Reduce Motion.
 - Pin a model group, choose automatic or manual refresh, and show the current quota mode in the menu bar tooltip.
 - Get guided recovery steps when the Antigravity CLI is unavailable or needs you to sign in.
+- Bagy now follows the macOS language preference and supports the same 12 languages as the Bagy website.
+- Bagy checks for updates with Sparkle. To check manually, choose Check for Updates… above Quit Bagy.
 
 Requires macOS 14 or later on Apple silicon or Intel, and the signed-in Google Antigravity CLI (`agy`).
