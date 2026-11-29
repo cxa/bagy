@@ -1,5 +1,9 @@
 # Release notes
 
+## v261129.1
+
+- The five-hour and weekly readings in the menu bar now update immediately when you switch between Remaining and Used, even while the dashboard is open.
+
 ## v261129.0
 
 First public release of Bagy, a macOS menu bar app for tracking Google Antigravity quota.

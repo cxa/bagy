@@ -1,8 +1,22 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Bagy</title>
+        <item>
+            <title>261129.1</title>
+            <pubDate>Sun, 29 Nov 2026 15:29:04 +0800</pubDate>
+            <link>https://github.com/cxa/bagy</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/bagy/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2611.29.1</sparkle:version>
+            <sparkle:shortVersionString>261129.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- The five-hour and weekly readings in the menu bar now update immediately when you switch between Remaining and Used, even while the dashboard is open.
+]]></description>
+            <enclosure url="https://github.com/cxa/bagy/releases/download/v261129.1/Bagy-261129.1.dmg" length="4284760" type="application/octet-stream" sparkle:edSignature="vexhMGy8z6q8bOabCIn61ws37TbAXpgwVENzz4u/PtavJ7htUpG9joPTAyST05MZpvoslqsKWAWn/2bcSsIFCw=="/>
+        </item>
         <item>
             <title>261129.0</title>
             <pubDate>Sun, 29 Nov 2026 01:49:43 +0800</pubDate>
@@ -22,10 +36,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 Requires macOS 14 or later on Apple silicon or Intel, and the signed-in Google Antigravity CLI (`agy`).
 ]]></description>
-            <enclosure url="https://github.com/cxa/bagy/releases/download/v261129.0/Bagy-261129.0.dmg?build=818b0c4" length="4284674" type="application/octet-stream" sparkle:edSignature="CvPAnZUrrd8vqY7H6HNpe3YZLJzaE22G2KMNZZ9ptsc/ortoM7elkUMIjSH1seL/UdsIM16IwBZ7MpLcX55NCw=="></enclosure>
+            <enclosure url="https://github.com/cxa/bagy/releases/download/v261129.0/Bagy-261129.0.dmg?build=818b0c4" length="4284674" type="application/octet-stream" sparkle:edSignature="CvPAnZUrrd8vqY7H6HNpe3YZLJzaE22G2KMNZZ9ptsc/ortoM7elkUMIjSH1seL/UdsIM16IwBZ7MpLcX55NCw=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: IqXfKA6QJmm5I9hczjBq+F+9jJb6ilvNXkk1RDnKsr5lXzkQbSQJityTNBd8dZoEAHHxO6Wrw1cU3e0tyhn6BQ==
-length: 2217
+</rss>
+<!-- sparkle-signatures:
+edSignature: IQx25mlsm/kftAUJABiufCIRCKOtXrFleOoCrM6eBE73IOni81Lyjxhxpe8EGFCZ0EV69RStMPs6CmR3fsAdBw==
+length: 3229
 -->
