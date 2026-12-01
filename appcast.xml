@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Bagy</title>
         <item>
+            <title>261201.0</title>
+            <pubDate>Tue, 01 Dec 2026 23:44:30 +0800</pubDate>
+            <link>https://github.com/cxa/bagy</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/bagy/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2612.01.0</sparkle:version>
+            <sparkle:shortVersionString>261201.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Quota refreshes can no longer open a browser for Google sign-in. If your session expires, Bagy pauses automatic retries until you sign in and check again.
+- Bagy pauses automatic quota refreshes while offline, keeps the last quota it retrieved, and resumes automatic refreshes when the connection returns.
+]]></description>
+            <enclosure url="https://github.com/cxa/bagy/releases/download/v261201.0/Bagy-261201.0.dmg" length="4281152" type="application/octet-stream" sparkle:edSignature="6490oRF9KutBrby8mziLZfb6z9ROe4++dwoEE9rwx7WAvYIRiQ5kmsUiO3hTtuzQo4xJLT/BlzpCg09WO9OBBA=="/>
+        </item>
+        <item>
             <title>261129.1</title>
             <pubDate>Sun, 29 Nov 2026 15:29:04 +0800</pubDate>
             <link>https://github.com/cxa/bagy</link>
@@ -41,6 +54,6 @@ Requires macOS 14 or later on Apple silicon or Intel, and the signed-in Google A
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: IQx25mlsm/kftAUJABiufCIRCKOtXrFleOoCrM6eBE73IOni81Lyjxhxpe8EGFCZ0EV69RStMPs6CmR3fsAdBw==
-length: 3229
+edSignature: yJ5rvqsfFzkmDoFjKuEEIXx+V+l5MeNRKdoqMFyliv29f+IySwLFfU6j8lCqDMbcgq3rTn+/SK/0cuaMagjCAg==
+length: 4404
 -->

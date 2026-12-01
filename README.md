@@ -9,10 +9,10 @@ Bagy shows your Google Antigravity five-hour and weekly quota in the macOS menu 
 
 ## Download
 
-1. Download [Bagy-261129.1.dmg](https://github.com/cxa/bagy/releases/download/v261129.1/Bagy-261129.1.dmg) and open it.
+1. Download [Bagy-261201.0.dmg](https://github.com/cxa/bagy/releases/download/v261201.0/Bagy-261201.0.dmg) and open it.
 2. Drag Bagy to Applications, then open it.
 
-SHA-256: `798d72def1d282a9e161e389b3baa10562d41023f66702dc5b12d2f925068fcd`
+SHA-256: `463d07a67a4cb235a8db7171aa5e1cbce8368de52a659b7f50173f4d4de8d434`
 
 See the [release notes](RELEASE_NOTES.md).
 

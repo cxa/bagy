@@ -1,5 +1,10 @@
 # Release notes
 
+## v261201.0
+
+- Quota refreshes can no longer open a browser for Google sign-in. If your session expires, Bagy pauses automatic retries until you sign in and check again.
+- Bagy pauses automatic quota refreshes while offline, keeps the last quota it retrieved, and resumes automatic refreshes when the connection returns.
+
 ## v261129.1
 
 - The five-hour and weekly readings in the menu bar now update immediately when you switch between Remaining and Used, even while the dashboard is open.
