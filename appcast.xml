@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Bagy</title>
         <item>
+            <title>261203.0</title>
+            <pubDate>Thu, 03 Dec 2026 00:32:19 +0800</pubDate>
+            <link>https://github.com/cxa/bagy</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/bagy/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2612.03.0</sparkle:version>
+            <sparkle:shortVersionString>261203.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Network and proxy errors during token refresh now report as Network unavailable instead of Sign-in required, keeping your last fetched quota intact.
+- Bagy automatically retries and refreshes quota when the network reconnects, wakes from sleep, or recovers from transient connection failures.
+- The menu bar error indicator now updates immediately when quota status recovers or fails while the dashboard is open.
+- Clicking outside the dashboard or choosing Check for Updates… now closes the dashboard automatically.
+]]></description>
+            <enclosure url="https://github.com/cxa/bagy/releases/download/v261203.0/Bagy-261203.0.dmg" length="4336547" type="application/octet-stream" sparkle:edSignature="Wq2FotO/SlAaUTW4mv8VnFq3znFWhtZnhaNuTvuS7i7klMtjxd7tHn5dfBtxc1nYbjiZb2FR5xprDEY1weP2Cw=="/>
+        </item>
+        <item>
             <title>261201.0</title>
             <pubDate>Tue, 01 Dec 2026 23:44:30 +0800</pubDate>
             <link>https://github.com/cxa/bagy</link>
@@ -54,6 +69,6 @@ Requires macOS 14 or later on Apple silicon or Intel, and the signed-in Google A
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: yJ5rvqsfFzkmDoFjKuEEIXx+V+l5MeNRKdoqMFyliv29f+IySwLFfU6j8lCqDMbcgq3rTn+/SK/0cuaMagjCAg==
-length: 4404
+edSignature: bSnAgvog5Bf+9CPkd3Vjn4Kqc+tvefhWs5AM4ruu7fPib4yHBErMPaeK6ctEce1JcSFbQraitJ0VFuvdEA1aDA==
+length: 5792
 -->

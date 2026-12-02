@@ -1,5 +1,12 @@
 # Release notes
 
+## v261203.0
+
+- Network and proxy errors during token refresh now report as Network unavailable instead of Sign-in required, keeping your last fetched quota intact.
+- Bagy automatically retries and refreshes quota when the network reconnects, wakes from sleep, or recovers from transient connection failures.
+- The menu bar error indicator now updates immediately when quota status recovers or fails while the dashboard is open.
+- Clicking outside the dashboard or choosing Check for Updates… now closes the dashboard automatically.
+
 ## v261201.0
 
 - Quota refreshes can no longer open a browser for Google sign-in. If your session expires, Bagy pauses automatic retries until you sign in and check again.
