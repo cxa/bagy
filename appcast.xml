@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Bagy</title>
         <item>
+            <title>261204.0</title>
+            <pubDate>Fri, 04 Dec 2026 19:05:00 +0800</pubDate>
+            <link>https://github.com/cxa/bagy</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/bagy/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2612.04.0</sparkle:version>
+            <sparkle:shortVersionString>261204.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Replaced the initial loading text with a full-size dial placeholder featuring scanning needles and shimmering skeleton bars, eliminating layout shift when quota arrives and keeping only the top-right loading indicator.
+- Removed the extra low-quota text row beneath the gauges and kept reset captions on a single line so switching between model groups keeps the dashboard height constant.
+]]></description>
+            <enclosure url="https://github.com/cxa/bagy/releases/download/v261204.0/Bagy-261204.0.dmg" length="4397475" type="application/octet-stream" sparkle:edSignature="pBNLi/WHso0mAke/oHcSnp3jPU7PKMkRd4SlghnsFUZyH7bnyTofOabLafFDBh1Vq2nloPz190kP9zumaglQDw=="/>
+        </item>
+        <item>
             <title>261203.0</title>
             <pubDate>Thu, 03 Dec 2026 00:32:19 +0800</pubDate>
             <link>https://github.com/cxa/bagy</link>
@@ -69,6 +82,6 @@ Requires macOS 14 or later on Apple silicon or Intel, and the signed-in Google A
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: bSnAgvog5Bf+9CPkd3Vjn4Kqc+tvefhWs5AM4ruu7fPib4yHBErMPaeK6ctEce1JcSFbQraitJ0VFuvdEA1aDA==
-length: 5792
+edSignature: U/Jfeg6iyi2dnwD26gofflsDthaFluxXX/RilDi9XHGQ6BCY5QTA7zwqL+HUCwFYyRLAzfvncLOzEavE6q0aBQ==
+length: 7050
 -->

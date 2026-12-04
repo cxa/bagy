@@ -1,5 +1,10 @@
 # Release notes
 
+## v261204.0
+
+- Replaced the initial loading text with a full-size dial placeholder featuring scanning needles and shimmering skeleton bars, eliminating layout shift when quota arrives and keeping only the top-right loading indicator.
+- Removed the extra low-quota text row beneath the gauges and kept reset captions on a single line so switching between model groups keeps the dashboard height constant.
+
 ## v261203.0
 
 - Network and proxy errors during token refresh now report as Network unavailable instead of Sign-in required, keeping your last fetched quota intact.
